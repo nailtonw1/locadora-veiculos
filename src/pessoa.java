@@ -1,4 +1,4 @@
-package model;
+
 
 public abstract class pessoa {
     protected String nome;

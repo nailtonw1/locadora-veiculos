@@ -1,4 +1,4 @@
-package model;
+
 
 public class funcionario extends pessoa {
 
