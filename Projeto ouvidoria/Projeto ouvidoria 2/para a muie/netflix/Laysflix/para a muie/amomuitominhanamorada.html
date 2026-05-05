@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para (Lays Daiany o amor da minha vida)</title>
+<style>
+body {
+  background-color: pink;
+  color: rgb(0, 0, 0);
+  padding: 50px 20px;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+p {
+  font-size: clamp(20px, 5vw, 30px);
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+button {
+  background-color: red;
+  color: white;
+  width: clamp(80px, 20vw, 120px);
+  height: clamp(35px, 8vw, 50px);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: clamp(14px, 3vw, 18px);
+  margin: 10px;
+  touch-action: manipulation;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px 10px;
+  }
+  
+  button {
+    min-width: 100px;
+    min-height: 45px;
+    font-size: 16px;
+  }
+}
+
+
+
+
+
+
+
+</style>
+
+<link rel="shortcut icon" href="https://icones.pro/wp-content/uploads/2021/02/icone-de-coeur-rouge-1.png">
+
+</head>
+
+<body>
+  <p> Quer ser mãe dos meus filhos? </p>
+<button onclick="showLove()">Sim</button>
+<button id="move" onclick="moveButton()">Não</button>
+
+<script>
+function moveButton() {
+  const button = document.getElementById('move');
+  button.style.position = 'absolute';
+  const x = Math.random() * (window.innerWidth - 100);
+  const y = Math.random() * (window.innerHeight - 100);
+  button.style.left = x + 'px';
+  button.style.top = y + 'px';
+}
+
+function showLove() {
+  alert('Sabia que você ia dizer sim! ❤️');
+  window.open('https://youtu.be/izGwDsrQ1eQ?si=i56sOZW6ZRVJboFI', '_blank');
+}
+
+
+</script>
+
+</body>
